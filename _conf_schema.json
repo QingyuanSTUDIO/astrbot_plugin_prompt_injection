@@ -1,0 +1,37 @@
+{
+  "enabled": {
+    "type": "bool",
+    "description": "Enable prompt injection",
+    "default": true
+  },
+  "prompt": {
+    "type": "text",
+    "description": "Prompt to append. Placeholders: {message}, {user_name}, {session_id}, {group_id}, {chat_type}",
+    "default": "Keep answers clear, accurate, and concise. Prefer Chinese when appropriate.",
+    "editor_mode": true,
+    "editor_language": "markdown",
+    "editor_theme": "vs-light"
+  },
+  "scope": {
+    "type": "string",
+    "description": "Injection scope",
+    "options": ["all", "private", "group"],
+    "default": "all"
+  },
+  "keywords": {
+    "type": "list",
+    "description": "Optional keyword list. Empty means every message.",
+    "default": []
+  },
+  "keyword_match": {
+    "type": "string",
+    "description": "Keyword matching mode",
+    "options": ["contains", "all"],
+    "default": "contains"
+  },
+  "temporary": {
+    "type": "bool",
+    "description": "Apply only to this request and do not persist in conversation history",
+    "default": true
+  }
+}
